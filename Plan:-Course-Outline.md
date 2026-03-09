@@ -15,6 +15,8 @@ The course culminates in a structured capstone project where students pull data 
 1. give coding newcomers a genuine foundation in Python before encountering more advanced material
 2. Free up Python 100 to spend more time on its data engineering, web scraping, and visualization content without rushing students who are still building basic fluency.
 
+**New students who were were interested in the Data track would take this course _instead_ of Intro to Programming (JavaScript).**
+
 ## Overall Learning Objectives
 
 ## Week-by-Week Learning Objectives
