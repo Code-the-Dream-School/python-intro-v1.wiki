@@ -1,9 +1,9 @@
 # Intro to Python Course Outline
 
-* See also: 
-  * [Intro to Python Notes](https://drive.google.com/drive/folders/1kkHsd92ifoCzpI25Mjh2bKW4Bq5cCOZp?usp=sharing)
-  * [Python 100 v2 Curriculum](https://github.com/Code-the-Dream-School/python-essentials-v2/tree/main/learning-objectives)
-  * [Intro to Programming v6 Curriculum](https://github.com/Code-the-Dream-School/intro-to-programming-2026/tree/main)
+See also: 
+* [Intro to Python Notes](https://drive.google.com/drive/folders/1kkHsd92ifoCzpI25Mjh2bKW4Bq5cCOZp?usp=sharing)
+* [Python 100 v2 Curriculum](https://github.com/Code-the-Dream-School/python-essentials-v2/tree/main/learning-objectives)
+* [Intro to Programming v6 Curriculum](https://github.com/Code-the-Dream-School/intro-to-programming-2026/tree/main)
 
 ## Course Purpose
 
