@@ -129,4 +129,4 @@ Completed by all students.
 
 * Py100 Week 1 - mapped to Intro to Python weeks 1-3 (syntax, control flow,), week 6 (functions), week 9 (debugging)
 * Py100 Week 2 - mkapped to week 4 (loops), week 5 (data structures), week 7 (file I/O and text data), week 8 (modules)
-* Py100 Week 3 - mapped to week 5 (list comprehensions), week 66 (functions & scope). **Decorators and closures left in Py100** to fit with with Dash/Plotly.
+* Py100 Week 3 - mapped to week 5 (list comprehensions), week 6 (functions & scope). **Decorators and closures left in Py100** to fit with with Dash/Plotly.
