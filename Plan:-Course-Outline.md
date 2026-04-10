@@ -37,55 +37,50 @@ By the end of this course, students will be able to:
   <tr>
     <td class="tg-0lax">1</td>
     <td class="tg-0lax">Python Basics</td>
-    <td class="tg-0lax">• Variables, data types, print/input<br>• Simple scripts that produce tangible output<br>• Debugging basics: reading error messages</td>
+    <td class="tg-0lax">• Variables, data types, print/input<br>• Simple scripts that produce tangible output<br>• Debugging basics: reading error messages<br>• Conceptual intro to version control (what it is and why it matters)</td>
   </tr>
   <tr>
     <td class="tg-0lax">2</td>
     <td class="tg-0lax">CLI &amp; Professional Environment</td>
-    <td class="tg-0lax">• Install Python locally and configure VS Code<br>• Basic CLI navigation (cd, ls/dir, mkdir, pwd, etc.)<br>• Understand the role of the terminal in a professional development<br>workflow<br>• Run Python scripts from the command line</td>
+    <td class="tg-0lax">• Install Python locally and configure VS Code<br>• Basic CLI navigation (cd, ls/dir, mkdir, pwd, etc.)<br>• Understand the role of the terminal in a professional development<br>workflow<br>• Run Python scripts from the command line<br>• Install Git; configure name and email; understand repos and commits conceptually</td>
   </tr>
   <tr>
     <td class="tg-0lax">3</td>
-    <td class="tg-0lax">Version Control with Git &amp; GitHub</td>
-    <td class="tg-0lax">• Understand the conceptual basis for version control and why it<br>matters<br>• Create and clone a repository<br>• Make commits, push changes, and open a pull request<br>• Establish the Git workflow used for the rest of the course</td>
+    <td class="tg-0lax">Control Flow</td>
+    <td class="tg-0lax">• if/else logic and comparison operators<br>• Boolean operators (and, or, not)<br>• Decision-making scripts (e.g., text-based prompts)<br>• Create/clone a GitHub repository; make first commit and open a pull request</td>
   </tr>
   <tr>
     <td class="tg-0lax">4</td>
-    <td class="tg-0lax">Control Flow</td>
-    <td class="tg-0lax">• if/else logic and comparison operators<br>• Boolean operators (and, or, not)<br>• Decision-making scripts (e.g., text-based prompts)<br>• Practice committing and pushing work via Git</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax">5</td>
     <td class="tg-0lax">Iteration &amp; Algorithms</td>
     <td class="tg-0lax">• For and while loops<br>• Loop patterns: counting, accumulating, searching<br>• Sorting and searching algorithms using loops<br>• Debugging loops</td>
   </tr>
   <tr>
-    <td class="tg-0lax">6</td>
+    <td class="tg-0lax">5</td>
     <td class="tg-0lax">Core Data Structures</td>
-    <td class="tg-0lax">• Lists, tuples, dictionaries, and sets<br>• Why different structures exist and when to use each<br>• Looping over structured data</td>
+    <td class="tg-0lax">• Lists, tuples, dictionaries, and sets<br>• Why different structures exist and when to use each<br>• Looping over structured data<br>• List comprehensions</td>
   </tr>
   <tr>
-    <td class="tg-0lax">7</td>
+    <td class="tg-0lax">6</td>
     <td class="tg-0lax">Functions &amp; Scope</td>
     <td class="tg-0lax">• Defining functions with parameters and return values<br>• Understanding variable scope<br>• Refactoring earlier scripts into modular functions</td>
   </tr>
   <tr>
-    <td class="tg-0pky">8</td>
+    <td class="tg-0pky">7</td>
     <td class="tg-0pky">Text Data &amp; Modules</td>
     <td class="tg-0pky">• Reading and writing .txt and .csv files<br>• Parsing lines into data structures (lists of dicts)<br>• Standard library modules: csv, os, datetime<br>• Intro to pip and virtual environments (conceptual)<br>• When to write your own code vs. import a module</td>
   </tr>
   <tr>
-    <td class="tg-0lax">9</td>
+    <td class="tg-0lax">8</td>
     <td class="tg-0lax">Errors &amp; Debugging</td>
     <td class="tg-0lax">• try/except and common runtime errors<br>• Defensive programming patterns<br>• Writing code that fails gracefully</td>
   </tr>
   <tr>
-    <td class="tg-0lax">10</td>
+    <td class="tg-0lax">9</td>
     <td class="tg-0lax">External Libraries &amp; APIs</td>
-    <td class="tg-0lax">• requests library and JSON parsing<br>• Calling a public API and handling the response<br>• Connecting API data back to dicts and lists<br>• Brief intro to HTML structure (context for Python 100 web scraping)</td>
+    <td class="tg-0lax">• requests library and JSON parsing<br>• Calling a public API and handling the response<br>• Connecting API data back to dicts and lists</td>
   </tr>
   <tr>
-    <td class="tg-0lax">11</td>
+    <td class="tg-0lax">10–11</td>
     <td class="tg-0lax">Final Project</td>
     <td class="tg-0lax">See "Final Project" section below.</td>
   </tr>
@@ -93,31 +88,34 @@ By the end of this course, students will be able to:
 
 ### Note on Git/GitHub & CLI Progression
 
-Version control and CLI skills are introduced in the first three weeks, giving students time to build understanding before applying the workflow to content assignments.
+Version control and CLI skills are woven into the first three weeks alongside Python content, rather than occupying a dedicated week.
 
-* Week 1: Students use an [online Python IDE](https://www.online-python.com/) since the focus is on Python syntax. Students upload .py file (downloaded from the IDE) for assignment submission.
-* Week 2: Local environment setup; CLI navigation and terminal fluency; running Python scripts from the command line. Students paste terminal output for assignment submission.
-* Week 3: Conceptual intro to version control; create and clone a repository; first commit and PR.
+* Week 1: Students use an [online Python IDE](https://www.online-python.com/) since the focus is on Python syntax. A conceptual intro to version control (what/why) is included, but no tooling yet. Students upload .py file (downloaded from the IDE) for assignment submission.
+* Week 2: Local environment setup; CLI navigation and terminal fluency; running Python scripts from the command line; Git installation and configuration. Students paste terminal output for assignment submission.
+* Week 3: First content week (Control Flow). Students create/clone a GitHub repository and submit their assignment via first commit and PR, establishing the Git workflow for the rest of the course.
 * Weeks 4-11: Normal Git workflow
 
 ## Final Project
 
-The final project uses a "structured choice" model: a mandatory core that all students complete, followed by a choice of three tracks that accommodate different interests and skill levels.
+The final project spans two weeks and uses a "structured choice" model: a mandatory core and CLI tool that all students complete (Week 10), followed by a choice of two extension tracks (Week 11).
 
-### Phase 1: Core Requirements
+### Week 10: Core Requirements + CLI Tool
 
 Completed by all students.
 
+**Phase 1: Core Requirements**
 * External data integration: connect a public web API using the requests library.
 * Data transformation: parse JSON response into a list of dictionaries.
-* Defensive programming: implement try/except blocks to handle connection and runtime errors
-* Modular design: refactor all logic into reusable functions with clear parameters and return values
+* Defensive programming: implement try/except blocks to handle connection and runtime errors.
+* Modular design: refactor all logic into reusable functions with clear parameters and return values.
 
-### Phase 2: Student Choice Extension
+**Phase 2: CLI Tool (required)**
+* Build a command-line interface where users can query or interact with the fetched data in real time, including argument-based behavior.
 
-* Option A - CLI Tool: Build a command-line interface where users can query or interact wit the fetched data in real time, including argument-based behavior.
-* Option B - Visual Analysis: Use fetched data to create visualizations using Matplotlib that answer specific data questions.
-* Option C - Data Pipeline: Clean and process API data and export it into a structured CSV file for external use.
+### Week 11: Student Choice Extension
+
+* Option A - Visual Analysis: Use fetched data to create visualizations using Matplotlib that answer specific data questions.
+* Option B - Data Pipeline: Clean and process API data and export it into a structured CSV file for external use.
 
 **Universal technical requirements:**
 * Modular design: reusable functions with clear parameters and return values.
@@ -127,6 +125,6 @@ Completed by all students.
 
 ## Mapping from Python 100 to Intro to Python
 
-* Py100 Week 1 - mapped to Intro to Python weeks 1-3 (syntax, control flow,), week 6 (functions), week 9 (debugging)
-* Py100 Week 2 - mkapped to week 4 (loops), week 5 (data structures), week 7 (file I/O and text data), week 8 (modules)
-* Py100 Week 3 - mapped to week 5 (list comprehensions), week 6 (functions & scope). **Decorators and closures left in Py100** to fit with with Dash/Plotly.
+* Py100 Week 1 - mapped to Intro to Python weeks 1 and 3 (syntax, control flow), week 6 (functions), week 8 (debugging)
+* Py100 Week 2 - mapped to week 4 (loops), week 5 (data structures), week 7 (file I/O, text data, and modules)
+* Py100 Week 3 - mapped to week 5 (list comprehensions), week 6 (functions & scope). **Decorators and closures left in Py100** to fit with Dash/Plotly.
